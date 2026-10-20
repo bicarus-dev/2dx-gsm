@@ -59,6 +59,7 @@ struct bm2dx_impl_@EXPECTED_BM2DX_PRODUCT_VERSION@_@EXPECTED_BM2DX_PRODUCT_TYPE@
         offsets::target_update_graph_data = (base + @RESOLVED_TARGET_UPDATE_GRAPH_DATA@);
         offsets::target_draw_graph_ctor = (base + @RESOLVED_TARGET_DRAW_GRAPH_CTOR@);
         offsets::target_result_graph_render = (base + @RESOLVED_TARGET_RESULT_GRAPH_RENDER@);
+        offsets::result_graph_state_offset = @RESOLVED_RESULT_GRAPH_STATE_OFFSET@;
         offsets::target_return_from_result = (base + @RESOLVED_TARGET_RETURN_FROM_RESULT@);
 #if HAS_RESOLVED_TARGET_QUICK_RETRY
         offsets::target_quick_retry = (base + @RESOLVED_TARGET_QUICK_RETRY@);

@@ -484,7 +484,7 @@ void* replacement_result_graph_render(void* a1)
 
     // force graph to re-render
     auto state = reinterpret_cast<std::int32_t*>
-        (std::bit_cast<std::uintptr_t>(a1) + 0xC10);
+        (std::bit_cast<std::uintptr_t>(a1) + offsets::result_graph_state_offset);
     auto original_state = *state;
 
     // poll for vefx button to cycle between other gauge graphs

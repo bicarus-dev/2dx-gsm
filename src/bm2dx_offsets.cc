@@ -51,6 +51,7 @@ namespace offsets
     std::uintptr_t target_update_graph_data = 0;
     std::uintptr_t target_draw_graph_ctor = 0;
     std::uintptr_t target_result_graph_render = 0;
+    std::ptrdiff_t result_graph_state_offset = 0;
     std::uintptr_t target_return_from_result = 0;
     std::uintptr_t target_quick_retry = 0;
 

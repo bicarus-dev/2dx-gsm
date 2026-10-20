@@ -37,12 +37,13 @@ if (MINGW)
     target_compile_options(${PROJECT_NAME} PRIVATE -fvisibility=hidden)
 endif()
 
-file(GLOB VERSIONS cmake/2dx-gsm.*.cmake)
+file(GLOB VERSIONS CONFIGURE_DEPENDS cmake/2dx-gsm.*.cmake)
 
 foreach(VERSION_PATH ${VERSIONS})
     get_filename_component(VERSION_FILE ${VERSION_PATH} NAME)
     message(STATUS "Adding game support from ${VERSION_FILE}...")
 
+    set(RESOLVED_RESULT_GRAPH_STATE_OFFSET 0xC10)
     include(${VERSION_PATH})
 
     if(DEFINED RESOLVED_TARGET_QUICK_RETRY)

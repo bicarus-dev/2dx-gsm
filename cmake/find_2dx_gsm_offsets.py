@@ -214,6 +214,9 @@ for dll in pathlib.Path(".").glob("bm2dx*.dll"):
         # RESOLVED_TARGET_RESULT_GRAPH_RENDER
         find_pattern("40 53 48 83 EC ? 83 B9 ? ? ? ? ? 48 8B D9 74 ? 33 C9")
         addresses["RESOLVED_TARGET_RESULT_GRAPH_RENDER"] = pe.get_rva_from_offset(pos())
+        # Displacement in cmp dword ptr [rcx + state], 2; do not assume the older layout.
+        mm.seek(pos() + 8)
+        addresses["RESOLVED_RESULT_GRAPH_STATE_OFFSET"] = struct.unpack("<I", mm.read(4))[0]
 
         # RESOLVED_TARGET_RETURN_FROM_RESULT
         try:

@@ -57,6 +57,7 @@ namespace offsets
     extern std::uintptr_t target_update_graph_data;
     extern std::uintptr_t target_draw_graph_ctor;
     extern std::uintptr_t target_result_graph_render;
+    extern std::ptrdiff_t result_graph_state_offset;
     extern std::uintptr_t target_return_from_result;
     extern std::uintptr_t target_quick_retry;
 
